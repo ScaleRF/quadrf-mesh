@@ -10,13 +10,13 @@ permissions:
 
 jobs:
   inactive-on-prep:
-    if: github.repository != 'radioroy/quadrf-mesh'
+    if: github.repository != 'ScaleRF/quadrf-mesh'
     runs-on: ubuntu-24.04
     steps:
       - run: echo "Release publishing is inactive until the public repository exists."
 
   release:
-    if: github.repository == 'radioroy/quadrf-mesh'
+    if: github.repository == 'ScaleRF/quadrf-mesh'
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 150
     permissions:

@@ -14,7 +14,7 @@
   <provides>
     <binary>meshtasticd-quadrf</binary>
   </provides>
-  <url type="homepage">https://github.com/radioroy/quadrf-mesh</url>
+  <url type="homepage">https://github.com/ScaleRF/quadrf-mesh</url>
   <developer id="io.github.radioroy">
     <name>Roy C. Gross</name>
   </developer>

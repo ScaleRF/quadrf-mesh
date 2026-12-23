@@ -140,4 +140,4 @@ This project is licensed under the GNU General Public License v3.0 (GPL-3.0). Se
 
 ### Trademarks & Disclaimer
 
-QuadRF is a trademark of Scale RF Inc. This repository is an independent open-source project and is not an official Scale RF Inc. or Meshtastic product or support channel.
+Meshtastic is a trademark of Meshtastic LLC. This repository is an independent open-source project and is not an official Meshtastic product or support channel.

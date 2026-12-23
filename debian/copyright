@@ -1,8 +1,8 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: quadrf-mesh
 Upstream-Contact: Roy C. Gross <61633595+radioroy@users.noreply.github.com>
-Source: https://github.com/radioroy/quadrf-mesh
-Disclaimer: This is an independent project and not an official Scale RF or Meshtastic product.
+Source: https://github.com/ScaleRF/quadrf-mesh
+Disclaimer: This is an independent project and not an official Meshtastic product.
 
 Files: *
 Copyright: 2026 Roy C. Gross
